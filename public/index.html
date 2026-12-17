@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BarHop</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="/">Bar<span>Hop</span></a>
+      <ul>
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/crawl">Plan a Crawl</a></li>
+        <li><a href="/about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Plan your next bar crawl</h1>
+      <p>Search any city, see its bars on a map, line up your stops and check in when you get there.</p>
+      <a class="button" href="/crawl">Start planning</a>
+    </section>
+
+    <section class="card">
+      <h2>Most popular bars</h2>
+      <p class="muted">The bars with the most check-ins.</p>
+      <div class="chart-box">
+        <canvas id="popularChart"></canvas>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Recent check-ins</h2>
+      <div id="recentCheckins">
+        <p class="muted">Loading...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>BarHop &middot; INST377 Final Project</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

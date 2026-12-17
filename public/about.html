@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | BarHop</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="/">Bar<span>Hop</span></a>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/crawl">Plan a Crawl</a></li>
+        <li><a href="/about" class="active">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>About BarHop</h1>
+      <p>
+        Planning a night out across several bars usually means switching between a map app, review
+        sites and a group chat. BarHop puts it all in one place. Search a city to see its bars, pubs,
+        beer gardens and nightclubs on a map, add the ones you want to visit to your crawl, and check
+        in with a rating when you get there.
+      </p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Search a city</h3>
+          <p class="muted">Find bars, pubs, beer gardens and nightclubs in any city.</p>
+        </div>
+        <div class="card">
+          <h3>Build a crawl</h3>
+          <p class="muted">Add stops, put them in order and see your route and distance on the map.</p>
+        </div>
+        <div class="card">
+          <h3>Check in</h3>
+          <p class="muted">Rate a bar from 1 to 5 and leave a comment for other people.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <p>
+        Bar data comes from the <a href="https://www.geoapify.com/" target="_blank">Geoapify</a> Places API.
+        Check-ins are stored in a <a href="https://supabase.com/" target="_blank">Supabase</a> database.
+        The site runs on an Express server hosted on Vercel, and uses Leaflet for the map and Chart.js
+        for the chart on the home page.
+      </p>
+    </section>
+
+    <section>
+      <h2>Created by</h2>
+      <p>Alfonso Lopez</p>
+    </section>
+
+    <section class="card">
+      <h2>Supported browsers</h2>
+      <table>
+        <tr>
+          <th>Platform</th>
+          <th>Browsers</th>
+        </tr>
+        <tr>
+          <td>Desktop</td>
+          <td>Chrome, Firefox, Safari and Edge</td>
+        </tr>
+        <tr>
+          <td>iOS</td>
+          <td>Safari on iPhone and iPad</td>
+        </tr>
+        <tr>
+          <td>Android</td>
+          <td>Chrome</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>BarHop &middot; INST377 Final Project</p>
+  </footer>
+</body>
+</html>

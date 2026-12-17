@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan a Crawl | BarHop</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="/">Bar<span>Hop</span></a>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/crawl" class="active">Plan a Crawl</a></li>
+        <li><a href="/about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Plan a Crawl</h1>
+
+    <section class="card">
+      <form id="searchForm" class="search-form">
+        <div>
+          <label for="city">City</label>
+          <input type="text" id="city" placeholder="e.g. Denver, CO">
+        </div>
+        <div>
+          <label for="category">Type</label>
+          <select id="category">
+            <option value="">All</option>
+            <option value="catering.bar">Bars</option>
+            <option value="catering.pub">Pubs</option>
+            <option value="catering.biergarten">Beer gardens</option>
+            <option value="adult.nightclub">Nightclubs</option>
+          </select>
+        </div>
+        <button type="submit">Search</button>
+      </form>
+      <p id="message"></p>
+    </section>
+
+    <section class="crawl-layout">
+      <div id="map"></div>
+      <div class="card">
+        <h2>My Crawl</h2>
+        <p class="muted" id="crawlDistance">0 stops</p>
+        <ol id="crawlList"></ol>
+        <button class="secondary small" id="clearCrawl">Clear crawl</button>
+      </div>
+    </section>
+
+    <section class="card" id="checkinSection">
+      <h2>Check in at <span id="checkinBarName"></span></h2>
+      <form id="checkinForm">
+        <div class="form-field">
+          <label for="visitorName">Your name</label>
+          <input type="text" id="visitorName" required>
+        </div>
+        <div class="form-field">
+          <label for="rating">Rating</label>
+          <select id="rating">
+            <option value="5">5 - Great</option>
+            <option value="4">4 - Good</option>
+            <option value="3">3 - Okay</option>
+            <option value="2">2 - Not great</option>
+            <option value="1">1 - Bad</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="comment">Comment</label>
+          <textarea id="comment" rows="3"></textarea>
+        </div>
+        <button type="submit">Submit check-in</button>
+        <button type="button" class="secondary" id="cancelCheckin">Cancel</button>
+      </form>
+      <p id="checkinMessage"></p>
+    </section>
+
+    <section>
+      <h2>Results</h2>
+      <div class="grid" id="results">
+        <p class="muted">Search for a city to see bars.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Recent check-ins</h2>
+      <div id="cityCheckins">
+        <p class="muted">Search for a city to see its check-ins.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>BarHop &middot; INST377 Final Project</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/js/crawl.js"></script>
+</body>
+</html>
